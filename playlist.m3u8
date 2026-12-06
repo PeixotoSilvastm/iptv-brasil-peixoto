@@ -3,8 +3,6 @@
 https://d6f8f5cf.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEdfTkZMQ2hhbm5lbF9ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="RedBullTv.br" tvg-name="484 Red Bull TV" group-title="Esportes",484 Red Bull TV
 https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/644/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="BandSports.br" tvg-name="Band Sports" group-title="Esportes",Band Sports
-http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br" tvg-name="Caze TV (Amagi TCL)" group-title="Esportes",Caze TV (Amagi TCL)
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
 #EXTINF:-1 tvg-id="CazeTV.br" tvg-name="CazéTV" group-title="Esportes",CazéTV
@@ -49,8 +47,6 @@ https://jmp2.uk/plu-66ed3eb27358ce000830df49.m3u8
 https://jmp2.uk/plu-69a20556814d27f4ae630a92.m3u8
 #EXTINF:-1 tvg-id="BandNews.br" tvg-name="BAND NEWS" group-title="Notícias",BAND NEWS
 https://cdn-5.nxplay.com.br/BAND_NEWS/playlist.m3u8
-#EXTINF:-1 tvg-id="BandNews.br" tvg-name="BandNews" group-title="Notícias",BandNews
-http://170.83.16.50/BAND_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="BMCNews.br" tvg-name="BM&C News" group-title="Notícias",BM&C News
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" group-title="Notícias",Canal Gov
@@ -68,7 +64,7 @@ https://jmp2.uk/plu-6317ba014d4d040007227f72.m3u8
 #EXTINF:-1 tvg-id="JovemPanNews.br" tvg-name="Jovem Pan News (Amagi TCL)" group-title="Notícias",Jovem Pan News (Amagi TCL)
 https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist720-p.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="Notícias",Record News
-http://170.83.16.50/RECORD_NEWS/index.m3u8
+http://186.219.52.187/record_news/index.m3u8
 #EXTINF:-1 tvg-id="RecordNews.br" tvg-name="Record News" group-title="Notícias",Record News
 https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
 #EXTINF:-1 tvg-id="SBTNews.br" tvg-name="SBT News" group-title="Notícias",SBT News
@@ -84,11 +80,7 @@ http://186.219.52.187/tv_camara/index.m3u8
 #EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" group-title="Notícias",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justica" group-title="Notícias",TV Justica
-http://170.83.16.50/TV_JUSTICA/index.m3u8
-#EXTINF:-1 tvg-id="TVJustica.br" tvg-name="TV Justica" group-title="Notícias",TV Justica
 http://186.219.52.187/tv_justica/index.m3u8
-#EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" group-title="Notícias",TV Senado
-http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="TVSenado.br" tvg-name="TV Senado" group-title="Notícias",TV Senado
 http://186.219.52.187/tv_senado/index.m3u8
 #EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="Veja+" group-title="Notícias",Veja+
@@ -97,8 +89,6 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/e0df8853124
 https://gpa-vja-samsungtvplus-br.otteravision.com/gpa/vja/vja.m3u8
 #EXTINF:-1 tvg-id="VEJAPlusTV.br" tvg-name="VEJA+ TV" group-title="Notícias",VEJA+ TV
 https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
-#EXTINF:-1 tvg-id="AXN.br" tvg-name="AXN" group-title="Filmes",AXN
-http://170.83.16.50/AXN/index.m3u8
 #EXTINF:-1 tvg-name="CINDIE TV" group-title="Filmes",CINDIE TV
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
 #EXTINF:-1 tvg-id="Moviesphere.br" tvg-name="Moviesphere Brasil" group-title="Filmes",Moviesphere Brasil
@@ -109,10 +99,6 @@ https://jmp2.uk/plu-6a281c0302b6c1c00a1fe570.m3u8
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-moviespherebrazil-runtimelatam/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTimeMovieNetwork.br" tvg-name="MyTime Movie Network Brazil" group-title="Filmes",MyTime Movie Network Brazil
 https://appletree-mytime-samsungbrazil.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyChannel.br" tvg-name="Sony Channel" group-title="Filmes",Sony Channel
-http://170.83.16.50/SONY_CHANNEL/index.m3u8
-#EXTINF:-1 tvg-id="SonyMovies.br" tvg-name="Sony Movies" group-title="Filmes",Sony Movies
-http://170.83.16.50/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-id="StudioUniversal.br" tvg-name="Studio Universal Latin America Brazil" group-title="Filmes",Studio Universal Latin America Brazil
 http://187.102.210.46/universo/index.m3u8
 #EXTINF:-1 tvg-id="Tcm.br" tvg-name="TCM 10 HD" group-title="Filmes",TCM 10 HD
@@ -133,8 +119,6 @@ https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 #EXTINF:-1 tvg-id="Record.br" tvg-name="RecordTV" group-title="Abertas",RecordTV
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
-#EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV!" group-title="Abertas",Rede TV!
-http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-id="RedeTV.br" tvg-name="Rede TV!" group-title="Abertas",Rede TV!
 http://186.219.52.187/rede_tv/index.m3u8
 #EXTINF:-1 tvg-id="SBTNacional.br" tvg-name="SBT Nacional" group-title="Abertas",SBT Nacional
