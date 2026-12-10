@@ -39,8 +39,6 @@ https://amg00378-mavtv-amg00378c4-lg-us-1984.playouts.now.amagi.tv/playlist/amg0
 https://jmp2.uk/sam-ATBD1500003ES.m3u8
 #EXTINF:-1 tvg-id="RedBullTv.br" tvg-name="Red Bull TV" group-title="Esportes",Red Bull TV
 https://jmp2.uk/sam-DEBC2300001EU.m3u8
-#EXTINF:-1 tvg-id="RedBullTv.br" tvg-name="RED BULL TV | Austria" group-title="Esportes",RED BULL TV | Austria
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
 #EXTINF:-1 tvg-id="Sportynet.br" tvg-name="SportyNet" group-title="Esportes",SportyNet
 https://jmp2.uk/plu-68ee7a1c177d2e7dd453b5fa.m3u8
 #EXTINF:-1 tvg-id="Ufc.br" tvg-name="UFC" group-title="Esportes",UFC
@@ -53,10 +51,6 @@ http://170.83.16.50/BAND_NEWS/index.m3u8
 https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 #EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" group-title="Notícias",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil" group-title="Notícias",CNN Brasil
-https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
-#EXTINF:-1 tvg-id="CNNBrasil.br" tvg-name="CNN Brasil (1080p)" group-title="Notícias",CNN Brasil (1080p)
-https://d25usgadhphvwi.cloudfront.net//hls/stv-plus1920x1080/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNBrasilMoney.br" tvg-name="CNN Brasil Money (Amagi LG BR)" group-title="Notícias",CNN Brasil Money (Amagi LG BR)
 https://amg01391-sbtinfast-amg01391c11-lg-br-9982.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnmoneyhevc-lgbr/playlist.m3u8
 #EXTINF:-1 tvg-id="GloboNews.br" tvg-name="GloboNews" group-title="Notícias",GloboNews
