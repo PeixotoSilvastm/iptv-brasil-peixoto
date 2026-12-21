@@ -13,12 +13,6 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/5a9eaefac55
 https://jmp2.uk/sam-CA4600017KV.m3u8
 #EXTINF:-1 tvg-name="Combate Global MMA" group-title="Esportes",Combate Global MMA
 https://jmp2.uk/sam-US4600006R8.m3u8
-#EXTINF:-1 tvg-id="ESPN.br" tvg-name="ESPN" group-title="Esportes",ESPN
-http://181.78.197.59:8000/play/a07z/index.m3u8
-#EXTINF:-1 tvg-id="ESPN3.br" tvg-name="ESPN 3" group-title="Esportes",ESPN 3
-http://181.78.197.59:8000/play/a081/index.m3u8
-#EXTINF:-1 tvg-id="ESPN4.br" tvg-name="ESPN 4" group-title="Esportes",ESPN 4
-http://181.78.197.59:8000/play/a07n/index.m3u8
 #EXTINF:-1 tvg-name="MAVTV BRASIL" group-title="Esportes",MAVTV BRASIL
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00378-maverickenterta-mavtv-smn-pt-samsung-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-name="MAVTV Motorsports" group-title="Esportes",MAVTV Motorsports
